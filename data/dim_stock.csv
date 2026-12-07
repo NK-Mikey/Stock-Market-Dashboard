@@ -2,18 +2,18 @@ StockID,Ticker,CompanyName,Sector,Industry
 1,AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals"
 2,GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services
 3,GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services
-4,NVDA,Nvidia,Information Technology,Semiconductors
-5,MSFT,Microsoft,Information Technology,Systems Software
+4,MSFT,Microsoft,Information Technology,Systems Software
+5,NVDA,Nvidia,Information Technology,Semiconductors
 6,AMZN,Amazon,Consumer Discretionary,Broadline Retail
-7,TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers
-8,META,Meta Platforms,Communication Services,Interactive Media & Services
-9,AVGO,Broadcom,Information Technology,Semiconductors
+7,META,Meta Platforms,Communication Services,Interactive Media & Services
+8,AVGO,Broadcom,Information Technology,Semiconductors
+9,TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers
 10,LLY,Lilly (Eli),Health Care,Pharmaceuticals
 11,BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings
 12,WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail
 13,JPM,JPMorgan Chase,Financials,Diversified Banks
-14,MU,Micron Technology,Information Technology,Semiconductors
-15,V,Visa Inc.,Financials,Transaction & Payment Processing Services
+14,V,Visa Inc.,Financials,Transaction & Payment Processing Services
+15,MU,Micron Technology,Information Technology,Semiconductors
 16,AMD,Advanced Micro Devices,Information Technology,Semiconductors
 17,XOM,ExxonMobil,Energy,Integrated Oil & Gas
 18,JNJ,Johnson & Johnson,Health Care,Pharmaceuticals
