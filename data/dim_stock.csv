@@ -11,8 +11,8 @@ StockID,Ticker,CompanyName,Sector,Industry
 10,LLY,Lilly (Eli),Health Care,Pharmaceuticals
 11,BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings
 12,WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail
-13,JPM,JPMorgan Chase,Financials,Diversified Banks
-14,MU,Micron Technology,Information Technology,Semiconductors
+13,MU,Micron Technology,Information Technology,Semiconductors
+14,JPM,JPMorgan Chase,Financials,Diversified Banks
 15,V,Visa Inc.,Financials,Transaction & Payment Processing Services
 16,AMD,Advanced Micro Devices,Information Technology,Semiconductors
 17,XOM,ExxonMobil,Energy,Integrated Oil & Gas
