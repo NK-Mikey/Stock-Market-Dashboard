@@ -22,5 +22,5 @@ StockID,Ticker,CompanyName,Sector,Industry
 21,CSCO,Cisco,Information Technology,Communications Equipment
 22,COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail
 23,PLTR,Palantir Technologies,Information Technology,Application Software
-24,KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages
-25,PG,Procter & Gamble,Consumer Staples,Personal Care Products
+24,PG,Procter & Gamble,Consumer Staples,Personal Care Products
+25,KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages
