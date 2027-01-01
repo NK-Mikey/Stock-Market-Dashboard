@@ -1,8 +1,8 @@
 StockID,Ticker,CompanyName,Sector,Industry
 1,AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals"
 2,GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services
-3,MSFT,Microsoft,Information Technology,Systems Software
-4,GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services
+3,GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services
+4,MSFT,Microsoft,Information Technology,Systems Software
 5,NVDA,Nvidia,Information Technology,Semiconductors
 6,AMZN,Amazon,Consumer Discretionary,Broadline Retail
 7,AVGO,Broadcom,Information Technology,Semiconductors
@@ -11,10 +11,10 @@ StockID,Ticker,CompanyName,Sector,Industry
 10,BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings
 11,LLY,Lilly (Eli),Health Care,Pharmaceuticals
 12,WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail
-13,V,Visa Inc.,Financials,Transaction & Payment Processing Services
-14,JPM,JPMorgan Chase,Financials,Diversified Banks
-15,MU,Micron Technology,Information Technology,Semiconductors
-16,AMD,Advanced Micro Devices,Information Technology,Semiconductors
+13,JPM,JPMorgan Chase,Financials,Diversified Banks
+14,V,Visa Inc.,Financials,Transaction & Payment Processing Services
+15,AMD,Advanced Micro Devices,Information Technology,Semiconductors
+16,MU,Micron Technology,Information Technology,Semiconductors
 17,XOM,ExxonMobil,Energy,Integrated Oil & Gas
 18,JNJ,Johnson & Johnson,Health Care,Pharmaceuticals
 19,MA,Mastercard,Financials,Transaction & Payment Processing Services
